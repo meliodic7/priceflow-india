@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PriceFlow India</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#050914;
+color:#fff;
+}
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 24px;
+position:sticky;
+top:0;
+backdrop-filter:blur(12px);
+background:rgba(10,15,25,.75);
+border-bottom:1px solid rgba(255,255,255,.08);
+z-index:100;
+}
+.logo{
+font-size:30px;
+font-weight:700;
+}
+.logo span{
+color:#38bdf8;
+}
+.links{
+display:flex;
+gap:20px;
+font-size:14px;
+color:#94a3b8;
+}
+.hero{
+padding:60px 20px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:radial-gradient(circle at top,#0b2440,#050914 60%);
+position:relative;
+overflow:hidden;
+}
+.hero::after{
+content:'';
+position:absolute;
+width:400px;
+height:400px;
+background:radial-gradient(circle,rgba(56,189,248,.16),transparent 70%);
+right:-80px;
+top:-40px;
+}
+.hero-inner{max-width:850px}
+.hero h1{
+font-size:44px;
+line-height:1.1;
+margin:0;
+}
+.hero p{
+color:#94a3b8;
+font-size:18px;
+margin-top:14px;
+}
+.btn{
+padding:12px 18px;
+border-radius:18px;
+font-weight:bold;
+border:none;
+cursor:pointer;
+margin:8px;
+}
+.primary{background:#38bdf8;color:#04111f}
+.secondary{
+background:transparent;
+border:1px solid rgba(255,255,255,.12);
+color:#fff;
+}
+.wrap{
+max-width:1150px;
+margin:auto;
+padding:24px;
+}
+.section-title{
+font-size:30px;
+margin:12px 0 20px;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:18px;
+}
+.card{
+background:rgba(255,255,255,.03);
+border:1px solid rgba(255,255,255,.08);
+padding:22px;
+border-radius:28px;
+backdrop-filter:blur(12px);
+transition:.25s;
+}
+.card:hover{
+transform:translateY(-5px);
+border-color:#334155;
+box-shadow:0 0 25px rgba(56,189,248,.08);
+}
+.top{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:15px;
+}
+.icon{
+font-size:22px;
+padding:12px;
+background:#0f172a;
+border-radius:16px;
+}
+.price{
+font-size:24px;
+font-weight:bold;
+margin-top:10px;
+}
+.sub{
+color:#94a3b8;
+font-size:14px;
+margin-top:4px;
+}
+.city,.trend{
+background:rgba(255,255,255,.03);
+border:1px solid rgba(255,255,255,.08);
+padding:24px;
+border-radius:28px;
+backdrop-filter:blur(12px);
+}
+select{
+width:100%;
+padding:15px;
+border-radius:18px;
+background:#0f172a;
+border:1px solid rgba(255,255,255,.1);
+color:#fff;
+font-size:15px;
+}
+.trends{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:18px;
+margin-top:20px;
+}
+.green{color:#22c55e}
+.red{color:#ef4444}
+@media(max-width:700px){
+.links{display:none}
+.hero h1{font-size:38px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo"><span style="font-weight:800;background:linear-gradient(90deg,#ffffff,#dbeafe);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Price</span><span style="font-weight:800;background:linear-gradient(90deg,#38bdf8,#2563eb);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Flow</span> <span style="color:#60a5fa;font-weight:700">India</span></div>
+<div class="links">
+<span>Home</span>
+<span>Prices</span>
+<span>City Rates</span>
+<span>About</span>
+</div>
+</nav>
+
+<section class="hero">
+<div class="hero-inner">
+
+<h1>Track India's Daily Prices</h1>
+<p>Gold, Fuel & Currency Rates</p><div style="margin-top:10px;color:#94a3b8;font-size:13px">Updated every 5 minutes • Fast • Accurate</div>
+<button class="btn primary">Check Prices</button>
+<button class="btn secondary">Select City</button>
+<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px">
+<span style="padding:10px 16px;background:#0f172a;border:1px solid rgba(255,255,255,.08);border-radius:999px;color:#cbd5e1">Gold</span>
+<span style="padding:10px 16px;background:#0f172a;border:1px solid rgba(255,255,255,.08);border-radius:999px;color:#cbd5e1">Silver</span>
+<span style="padding:10px 16px;background:#0f172a;border:1px solid rgba(255,255,255,.08);border-radius:999px;color:#cbd5e1">Petrol</span>
+<span style="padding:10px 16px;background:#0f172a;border:1px solid rgba(255,255,255,.08);border-radius:999px;color:#cbd5e1">LPG</span>
+<span style="padding:10px 16px;background:#0f172a;border:1px solid rgba(255,255,255,.08);border-radius:999px;color:#cbd5e1">USD/INR</span>
+</div></div>
+<div style="text-align:center;margin-top:-18px;color:#94a3b8;font-size:12px">
+Trusted • Fast • Updated
+</div>
+</section>
+<div class="wrap" style="margin-top:-30px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px">
+<div class="card"><div class="sub">Gold</div><div class="price">₹9,820/g</div><div class="green">▲ +₹120</div></div>
+<div class="card"><div class="sub">Petrol</div><div class="price">₹102.34/L</div><div class="red">▼ -₹0.45</div></div>
+<div class="card"><div class="sub">LPG Price</div><div class="price">₹112/g</div><div class="green">+₹2.5</div></div>
+<div class="card"><div class="sub">USD/INR</div><div class="price">₹85.4</div><div class="green">Live</div></div>
+</div>
+</div>
+
+
+<div class="wrap">
+
+<h2 class="section-title">Live Daily Prices</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="top">
+<div class="icon">🟡</div>
+<span class="green">+₹120</span>
+</div>
+<h3>Gold Rate</h3>
+<div class="price">₹9,820/g</div>
+<p class="sub">24K Gold • Updated 2 mins ago</p>
+</div>
+
+<div class="card">
+<div class="top">
+<div class="icon">⛽</div>
+<span class="red">-₹0.45</span>
+</div>
+<h3>Petrol & Diesel</h3>
+<div class="price">₹102.34/L</div>
+<p class="sub">India City • Updated 5 mins ago</p>
+</div>
+
+<div class="card">
+<div class="top">
+<div class="icon">◉</div>
+<span class="green">+₹2.5</span>
+</div>
+<h3>Silver Price</h3>
+<div class="price">₹112/g</div>
+<p class="sub">Updated 5 mins ago</p>
+</div>
+
+<div class="card">
+<div class="top">
+<div class="icon">◎</div>
+<span class="red">₹980</span>
+</div>
+<h3>LPG Gas Price</h3>
+<div class="price">Domestic Cylinder</div>
+<p class="sub">Updated Today</p>
+</div>
+
+<div class="card">
+<div class="top">
+<div class="icon">$</div>
+<span class="green">₹85.4</span>
+</div>
+<h3>USD → INR</h3>
+<div class="price">1 USD = ₹85.4</div>
+<p class="sub">Live Exchange Rate</p>
+</div>
+
+</div>
+
+<div style="margin-top:30px" class="city">
+<h2>Select Your City</h2>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px">
+<button class="btn primary">Delhi</button>
+<button class="btn secondary">Mumbai</button>
+<button class="btn secondary">Bangalore</button>
+<button class="btn secondary">Hyderabad</button>
+<button class="btn secondary">Chennai</button>
+<button class="btn secondary">Kolkata</button></div><div style="margin-top:10px;color:#94a3b8;font-size:12px"></div>
+<select><option>Delhi</option><option>Mumbai</option><option>Bangalore</option><option>Hyderabad</option>
+<option>Chennai</option><option>Kolkata</option><option>Pune</option><option>Ahmedabad</option>
+<option>Jaipur</option><option>Lucknow</option><option>Patna</option><option>Ranchi</option>
+<option>Bhubaneswar</option><option>Cuttack</option><option>Rourkela</option><option>Puri</option>
+<option>Sambalpur</option><option>Srinagar</option><option>Jammu</option><option>Anantnag</option>
+<option>Baramulla</option><option>Guwahati</option><option>Bhopal</option><option>Indore</option>
+<option>Nagpur</option><option>Surat</option><option>Kochi</option><option>Visakhapatnam</option>
+<option>Varanasi</option><option>Kanpur</option><option>Noida</option><option>Gurgaon</option></select>
+</div>
+
+<div style="margin-top:35px" class="city">
+<h2>Today's Updates</h2>
+<p>Gold +₹120 today</p>
+<p>Silver +₹2.5 today</p>
+<p>LPG prices stable</p>
+<p>USD/INR unchanged</p>
+</div>
+
+
+
+<div style="margin-top:35px" class="city">
+<h2>Most Checked Today</h2>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<span style="padding:10px 14px;background:#0f172a;border:1px solid rgba(255,255,255,.08);border-radius:999px;color:#cbd5e1">Gold Rate</span>
+<span style="padding:10px 14px;background:#0f172a;border:1px solid rgba(255,255,255,.08);border-radius:999px;color:#cbd5e1">Petrol Price</span>
+<span style="padding:10px 14px;background:#0f172a;border:1px solid rgba(255,255,255,.08);border-radius:999px;color:#cbd5e1">LPG Price</span>
+</div>
+</div>
+
+</div>
+<footer style="margin-top:50px;padding:30px;text-align:center;color:#94a3b8;border-top:1px solid rgba(255,255,255,.08)">
+PriceFlow India • About • Privacy • Contact<br>
+Updated every 5 minutes
+</footer>
+</body>
+</html>
